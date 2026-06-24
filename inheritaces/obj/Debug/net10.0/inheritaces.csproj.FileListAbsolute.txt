@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\bin\Debug\net10.0\inheritaces.exe
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\bin\Debug\net10.0\inheritaces.deps.json
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\bin\Debug\net10.0\inheritaces.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\bin\Debug\net10.0\inheritaces.dll
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\bin\Debug\net10.0\inheritaces.pdb
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\obj\Debug\net10.0\inheritaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\obj\Debug\net10.0\inheritaces.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\obj\Debug\net10.0\inheritaces.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\obj\Debug\net10.0\inheritaces.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\obj\Debug\net10.0\inheritaces.dll
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\obj\Debug\net10.0\refint\inheritaces.dll
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\obj\Debug\net10.0\inheritaces.pdb
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\obj\Debug\net10.0\inheritaces.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\inheritaces\inheritaces\obj\Debug\net10.0\ref\inheritaces.dll
